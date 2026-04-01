@@ -10,6 +10,7 @@ An advanced ML-based system for predicting cricket match outcomes across multipl
 - **Wickets**: Forecast total wickets
 - **Batsmen Performance**: Individual batsmen predictions (runs, fours, sixes)
 - **Match Winner**: Predict winning team
+- **🆕 Data Scraper**: Extract live match data from crex.com
 
 ## Architecture
 
@@ -20,6 +21,24 @@ Input Data → Analysis Agents → Feature Engineering → Model Ensemble → Pr
 ```
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for detailed system design.
+See [SCRAPER_GUIDE.md](SCRAPER_GUIDE.md) for data scraping instructions.
+
+## Data Collection
+
+### Scrape Live Data from crex.com
+
+```bash
+# Run the scraper to extract current match data
+python scrapers/run_scraper.py
+
+# Data will be saved to data/raw/scraped/
+# - matches.csv
+# - players.csv
+# - venues.csv
+# - training_data.csv
+```
+
+See [SCRAPER_GUIDE.md](SCRAPER_GUIDE.md) for detailed scraping instructions.
 
 ## Installation
 
