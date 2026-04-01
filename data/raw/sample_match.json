@@ -1,0 +1,168 @@
+{
+  "team1": {
+    "name": "India",
+    "players": [
+      {
+        "name": "Virat Kohli",
+        "role": "Batsman",
+        "stats": {
+          "matches": 115,
+          "runs": 4008,
+          "balls_faced": 2810,
+          "innings": 107,
+          "not_outs": 31,
+          "avg": 52.73,
+          "sr": 142.62,
+          "hundreds": 1,
+          "fifties": 37,
+          "fours": 357,
+          "sixes": 117
+        },
+        "recent_form": [50, 82, 12, 64, 101],
+        "venue_avg": 45.5,
+        "vs_opponent_avg": 48.2
+      },
+      {
+        "name": "Rohit Sharma",
+        "role": "Batsman",
+        "stats": {
+          "matches": 148,
+          "runs": 3974,
+          "balls_faced": 2810,
+          "innings": 143,
+          "not_outs": 32,
+          "avg": 31.79,
+          "sr": 141.39,
+          "hundreds": 5,
+          "fifties": 29,
+          "fours": 435,
+          "sixes": 190
+        },
+        "recent_form": [0, 121, 15, 48, 71],
+        "venue_avg": 38.4,
+        "vs_opponent_avg": 42.1
+      },
+      {
+        "name": "Hardik Pandya",
+        "role": "All-rounder",
+        "stats": {
+          "matches": 80,
+          "runs": 1250,
+          "balls_faced": 850,
+          "innings": 65,
+          "not_outs": 20,
+          "avg": 26.5,
+          "sr": 147.0,
+          "hundreds": 0,
+          "fifties": 5,
+          "fours": 95,
+          "sixes": 58,
+          "wickets": 65,
+          "economy": 8.2
+        },
+        "recent_form": [30, 15, 42, 11, 23],
+        "venue_avg": 28.5,
+        "vs_opponent_avg": 32.0
+      }
+    ],
+    "ranking": 1,
+    "recent_form": ["W", "W", "L", "W", "W"]
+  },
+  "team2": {
+    "name": "Australia",
+    "players": [
+      {
+        "name": "David Warner",
+        "role": "Batsman",
+        "stats": {
+          "matches": 110,
+          "runs": 3127,
+          "balls_faced": 2210,
+          "innings": 105,
+          "not_outs": 20,
+          "avg": 33.86,
+          "sr": 141.52,
+          "hundreds": 1,
+          "fifties": 22,
+          "fours": 312,
+          "sixes": 95
+        },
+        "recent_form": [35, 81, 12, 0, 49],
+        "venue_avg": 32.5,
+        "vs_opponent_avg": 38.7
+      },
+      {
+        "name": "Steve Smith",
+        "role": "Batsman",
+        "stats": {
+          "matches": 63,
+          "runs": 1028,
+          "balls_faced": 780,
+          "innings": 58,
+          "not_outs": 14,
+          "avg": 22.78,
+          "sr": 131.79,
+          "hundreds": 0,
+          "fifties": 5,
+          "fours": 88,
+          "sixes": 21
+        },
+        "recent_form": [35, 12, 9, 44, 22],
+        "venue_avg": 28.3,
+        "vs_opponent_avg": 31.2
+      },
+      {
+        "name": "Glenn Maxwell",
+        "role": "All-rounder",
+        "stats": {
+          "matches": 95,
+          "runs": 1800,
+          "balls_faced": 1200,
+          "innings": 75,
+          "not_outs": 18,
+          "avg": 30.5,
+          "sr": 150.0,
+          "hundreds": 0,
+          "fifties": 8,
+          "fours": 125,
+          "sixes": 85,
+          "wickets": 75,
+          "economy": 7.5
+        },
+        "recent_form": [15, 55, 0, 28, 40],
+        "venue_avg": 35.0,
+        "vs_opponent_avg": 38.5
+      }
+    ],
+    "ranking": 2,
+    "recent_form": ["W", "L", "W", "L", "W"]
+  },
+  "venue": {
+    "name": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "avg_total_runs": 158.5,
+    "avg_first_innings_runs": 162.0,
+    "avg_wickets": 6.2,
+    "avg_fours": 17.5,
+    "avg_sixes": 8.3,
+    "pitch_type": "balanced",
+    "ground_size": "large",
+    "is_day_night_venue": true
+  },
+  "match_info": {
+    "format": "T20",
+    "date": "2024-02-15",
+    "is_day_night": true,
+    "season": "2024",
+    "tournament": "India vs Australia T20 Series",
+    "toss_winner": "India",
+    "toss_decision": "bat"
+  },
+  "pitch_report": {
+    "report_text": "The MCG pitch is expected to be balanced with good bounce and carry. The surface is hard and even, which should favor both batsmen and bowlers. There might be some assistance for the pacers early on under lights. The dimensions are large, so boundaries won't be easy.",
+    "pitch_type": "balanced",
+    "expected_behavior": "Competitive match with par score around 160",
+    "weather_condition": "Clear, 22°C"
+  }
+}
